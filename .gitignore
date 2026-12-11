@@ -1,0 +1,25 @@
+# node dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# local environment variables
+.env
+.env.*
+!.env.example
+
+# logs
+logs/
+*.log
+
+# test coverage
+coverage/
+.nyc_output/
+
+# temporary system files and editors
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
