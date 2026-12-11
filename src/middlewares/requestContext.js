@@ -19,7 +19,6 @@ export function requestContext(req, res, next) {
     const durationMs = Number((elapsedNs / 1e6).toFixed(2));
 
     const logPayload = {
-      request_id: requestId,
       http: {
         method: req.method,
         path: req.originalUrl || req.url,
