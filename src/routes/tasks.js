@@ -161,7 +161,7 @@ router.patch('/tasks/:id', async (req, res, next) => {
       if (typeof title !== 'string' || title.trim().length === 0 || title.trim().length > 255) {
         throw createHttpError(
           400,
-          'The "title" field must not be empty and shorter than 255 characters.',
+          'The "title" field must NOT be empty and MUST be shorter than 255 characters.',
           'VALIDATION_ERROR'
         );
       }
