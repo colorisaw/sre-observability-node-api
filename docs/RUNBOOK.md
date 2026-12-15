@@ -62,7 +62,7 @@ ORDER BY elapsed DESC;
 > Reduce concurrent load or adjust resources if contention persists.
 
 ### Symptom C: Container terminated with OOMKilled / exit code 137
-** 1. Check container exit state**
+**1. Check container exit state**
 
 ```bash
 docker compose ps -a
