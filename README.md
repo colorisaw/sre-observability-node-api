@@ -74,4 +74,4 @@ npm test
 ```
 
 > [!NOTE]
-> For on-call triage procedures, failure simulations, and Datadog log queries, see <./docs/[RUNBOOK.md](http://RUNBOOK.md)>.
+> For on-call triage procedures, failure simulations, and Datadog log queries, see <./docs/RUNBOOK.md>.
